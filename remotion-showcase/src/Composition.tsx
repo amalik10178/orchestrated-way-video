@@ -230,10 +230,10 @@ function Interview() {
       <div
         style={{
           position: "absolute",
-          left: 65,
-          right: 65,
-          top: 60,
-          bottom: 60,
+          left: 112,
+          right: 112,
+          top: 63,
+          bottom: 63,
           overflow: "hidden",
           border: "1px solid #a16053",
         }}
@@ -252,9 +252,7 @@ function Interview() {
           style={{
             width: "100%",
             height: "100%",
-            objectFit: "cover",
-            scale: "1.15",
-            transformOrigin: "50% 58%",
+            objectFit: "contain",
           }}
         />
         <div
